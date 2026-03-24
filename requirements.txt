@@ -1,0 +1,7 @@
+# NOTE: Pillow is NOT bundled into the Lambda zip.
+# It is provided at runtime via the KLayers public Lambda layer (see terraform/variables.tf).
+# Install locally only for running tests:
+#   pip install -r requirements.txt
+Pillow==10.3.0
+boto3==1.34.0
+pytest==8.2.0
